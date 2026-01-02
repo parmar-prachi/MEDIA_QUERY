@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEDIA-QUERY</title>
+
+
+    <!-- css file attechment -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- media css file attechment -->
+    <link rel="stylesheet" href="./assets/css/media.css">
+
+    <!-- fonts css file attechment -->
+    <link rel="stylesheet" href="./assets/css/fonts.css">
+
+    <!-- font awesome attechment -->
+    <link rel="stylesheet" href="./assets/css/all.min.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="topbar">
+            <div class="container">
+                <div class="row items-center">
+                    <div class="col-10 col-xs-12">
+                        <div class="tag">
+                            <p>Your Best Trip</p>
+                        </div>
+                    </div>
+                    <div class="col-2">
+                        <div class="button">
+                            <a href="#">Log in</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <h2>Blog Post</h2>
+            <div class="container">
+                <div class="row items-center row-gap justify-center">
+                    <div class="col-4 col-xl-4 col-md-6 col-sm-12">
+                        <div class="group">
+                            <div class="group-img1">
+                                <img src="./assets/images/pic1.jpeg" alt="pic1">
+                            </div>
+                            <div class="group-text">
+                                <span>may 1 , 2025</span>
+                                <h3>5 game-changing road trips need to konw</h3>
+                                <p>Through winding roads and towering peaks, adventure calls where nature speaks.</p>
+
+                                <div class="btn">
+                                    <a href="#">
+                                        Read post
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-4 col-xl-4 col-md-6  col-sm-12">
+                        <div class="group">
+                            <div class="group-img2">
+                                <img src="./assets/images/pic2.jpeg" alt="pic2">
+                            </div>
+                            <div class="group-text">
+                                <span>may 2 , 2025</span>
+                                <h3>the ultimate miato new york road trip ltinerary.</h3>
+                                <p>Majestic peaks and winding trails, in New York's mountains, adventure never fails.
+                                </p>
+
+                                <div class="btn">
+                                    <a href="#">
+                                        Read post
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-4 col-xl-4 col-md-6  col-sm-12">
+                        <div class="group">
+                            <div class="group-img3">
+                                <img src="./assets/images/pic3.jpeg" alt="pic3">
+                            </div>
+                            <div class="group-text">
+                                <span>may 3 , 2025</span>
+                                <h3>after 4 adventures , this is my favorite road trip playlist</h3>
+                                <p>With sandy toes and ocean breeze, every beach road leads to blissful ease.</p>
+
+                                <div class="btn">
+                                    <a href="#">
+                                        Read post
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- question 2 -->
+        <section class="pt">
+            <div class="container">
+                <div class="row items-center justify-center row-gap">
+                    <div class="col-3 col-lg-5 col-sm-12">
+                        <div class="card">
+                            <div class="image">
+                                <img src="./assets/images/user1.png" alt="user1" class="profile-image">
+                            </div>
+                            <div class="text-data">
+                                <span class="name">
+                                  Leana Smith
+                                </span>
+                                <span class="job">
+                                    Web-Developer & IT-Trainer
+                                </span>
+                            </div>
+                            <div class="media-buttons">
+                                <div class="social-icon">
+                                    <a href="#" class="link">
+                                        <i class="fa-brands fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="link">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                    <a href="#" class="link">
+                                        <i class="fa-brands fa-x-twitter"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="buttons">
+                                <div class="button1">
+                                   View profile
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3 col-lg-5 col-sm-12">
+                        <div class="card">
+                            <div class="image">
+                                <img src="./assets/images/user2.png" alt="user2" class="profile-image">
+                            </div>
+                            <div class="text-data">
+                                <span class="name">
+                                   Arisha Doe
+                                </span>
+                                <span class="job">
+                                    Engineer
+                                </span>
+                            </div>
+                            <div class="media-buttons">
+                                <div class="social-icon">
+                                    <a href="#" class="link">
+                                        <i class="fa-brands fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="link">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                    <a href="#" class="link">
+                                        <i class="fa-brands fa-x-twitter"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="buttons">
+                                <div class="button1">
+                                    View profile
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3 col-lg-5 col-sm-12">
+                        <div class="card">
+                            <div class="image">
+                                <img src="./assets/images/user1.png" alt="user1" class="profile-image">
+                            </div>
+                            <div class="text-data">
+                                <span class="name">
+                                   Alina Wick
+                                </span>
+                                <span class="job">
+                                  Marketing
+                                </span>
+                            </div>
+                            <div class="media-buttons">
+                                <div class="social-icon">
+                                    <a href="#" class="link">
+                                        <i class="fa-brands fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="link">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                    <a href="#" class="link">
+                                        <i class="fa-brands fa-x-twitter"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="buttons">
+                                <div class="button1">
+                                    View profile
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3 col-lg-5 col-sm-12">
+                        <div class="card">
+                            <div class="image">
+                                <img src="./assets/images/user2.png" alt="user2" class="profile-image">
+                            </div>
+                            <div class="text-data">
+                                <span class="name">
+                                   Kanye West
+                                </span>
+                                <span class="job">
+                                   Senior Web-Developer
+                                </span>
+                            </div>
+                            <div class="media-buttons">
+                                <div class="social-icon">
+                                    <a href="#" class="link">
+                                        <i class="fa-brands fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="link">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                    <a href="#" class="link">
+                                        <i class="fa-brands fa-x-twitter"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="buttons">
+                                <div class="button1">
+                                    View profile
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
